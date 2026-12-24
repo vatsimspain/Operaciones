@@ -20,7 +20,8 @@
  
 ## Releases & Changelog
 
-<img width="528" height="425" alt="image" src="https://github.com/user-attachments/assets/aba8d425-50ad-4094-a666-bc31729aa6b5" />
+<img width="529" height="426" alt="image" src="https://github.com/user-attachments/assets/b2d45872-9ca4-4e37-b019-a20cb5d456de" />
+
 
 
  - <a href='https://files.aero-nav.com/LEXX'>Descarga nuestros sectores desde GNG</a>

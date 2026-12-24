@@ -55,7 +55,7 @@ m_Column:COPX:7:1:10065:22:22:0:TopSky plugin:::1:0.0
 m_Column:XFL:4:1:10003:24:24:1:TopSky plugin:::1:0.0
 m_Column:ETX:5:1:10017:0:0:0:TopSky plugin:::1:0.0
 m_Column:SI:4:1:10014:20:0:0:TopSky plugin:::1:0.0
-m_Column:STND:5:1:2:1:0:1:Ground Radar plugin:Ground Radar plugin::1:0.0
+m_Column:STND:5:1:2:9020:0:1:Ground Radar plugin:SACTA Plugin::1:0.0
 m_Column:ACC:6:1:24:107:146:1:SACTA Plugin:SACTA Plugin:SACTA Plugin:0:0.0
 m_Column:LND:3:1:640:650:0:1:VCH:VCH::0:0.0
 m_Column:COM:4:1:58:32:0:1:TopSky plugin:::0:0.0
